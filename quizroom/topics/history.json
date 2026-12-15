@@ -1,0 +1,105 @@
+{
+  "topic": "History",
+  "questions": [
+    {
+      "question": "In which year did humans first land on the Moon?",
+      "options": [
+        "1959",
+        "1969",
+        "1979",
+        "1989"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Who was the first president of the United States?",
+      "options": [
+        "Abraham Lincoln",
+        "Thomas Jefferson",
+        "John Adams",
+        "George Washington"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Which civilization built Machu Picchu?",
+      "options": [
+        "Roman",
+        "Inca",
+        "Maya",
+        "Aztec"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "In which year did the Berlin Wall fall?",
+      "options": [
+        "1979",
+        "1985",
+        "1989",
+        "1993"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Who was the first woman to win a Nobel Prize?",
+      "options": [
+        "Marie Curie",
+        "Rosalind Franklin",
+        "Ada Lovelace",
+        "Jane Goodall"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Which city was buried by Mount Vesuvius in 79 CE?",
+      "options": [
+        "Athens",
+        "Sparta",
+        "Pompeii",
+        "Florence"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Which country gifted the Statue of Liberty to the United States?",
+      "options": [
+        "Spain",
+        "France",
+        "Italy",
+        "Canada"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Which ancient civilization built the pyramids at Giza?",
+      "options": [
+        "Egyptian",
+        "Greek",
+        "Persian",
+        "Roman"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Who led the Salt March in 1930?",
+      "options": [
+        "Nelson Mandela",
+        "Martin Luther King Jr.",
+        "Mahatma Gandhi",
+        "Jawaharlal Nehru"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "In which year did the Titanic sink?",
+      "options": [
+        "1902",
+        "1912",
+        "1922",
+        "1932"
+      ],
+      "correctIndex": 1
+    }
+  ]
+}

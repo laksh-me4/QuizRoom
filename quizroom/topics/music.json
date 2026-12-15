@@ -1,0 +1,105 @@
+{
+  "topic": "Music",
+  "questions": [
+    {
+      "question": "How many strings does a standard violin have?",
+      "options": [
+        "Four",
+        "Five",
+        "Six",
+        "Eight"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Which band released the album Abbey Road?",
+      "options": [
+        "Queen",
+        "The Beatles",
+        "Fleetwood Mac",
+        "The Rolling Stones"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Which instrument has a slide that changes the pitch?",
+      "options": [
+        "Trumpet",
+        "Tuba",
+        "Trombone",
+        "French horn"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Who composed The Four Seasons violin concertos?",
+      "options": [
+        "Mozart",
+        "Vivaldi",
+        "Beethoven",
+        "Bach"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Which singer released the album 1989 in 2014?",
+      "options": [
+        "Adele",
+        "Rihanna",
+        "Taylor Swift",
+        "Lady Gaga"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "What musical term means gradually getting louder?",
+      "options": [
+        "Crescendo",
+        "Staccato",
+        "Adagio",
+        "Diminuendo"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Which instrument typically has black and white keys?",
+      "options": [
+        "Cello",
+        "Flute",
+        "Piano",
+        "Trumpet"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Reggae originated in which country?",
+      "options": [
+        "Cuba",
+        "Jamaica",
+        "Brazil",
+        "United States"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Who was the lead singer of Queen at Live Aid in 1985?",
+      "options": [
+        "David Bowie",
+        "Elton John",
+        "Freddie Mercury",
+        "George Michael"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Which instrument family includes the snare drum?",
+      "options": [
+        "Strings",
+        "Woodwind",
+        "Brass",
+        "Percussion"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

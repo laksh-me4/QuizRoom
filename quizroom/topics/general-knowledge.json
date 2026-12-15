@@ -1,0 +1,105 @@
+{
+  "topic": "General Knowledge",
+  "questions": [
+    {
+      "question": "How many sides does a hexagon have?",
+      "options": [
+        "Five",
+        "Six",
+        "Seven",
+        "Eight"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "What is the largest ocean on Earth?",
+      "options": [
+        "Atlantic",
+        "Indian",
+        "Arctic",
+        "Pacific"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "How many keys are on a standard full-size piano?",
+      "options": [
+        "76",
+        "88",
+        "96",
+        "100"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Which fruit is dried to make a prune?",
+      "options": [
+        "Peach",
+        "Apricot",
+        "Plum",
+        "Fig"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "What color is the center circle of Japan’s flag?",
+      "options": [
+        "Blue",
+        "White",
+        "Red",
+        "Green"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "How many minutes are in three hours?",
+      "options": [
+        "120",
+        "150",
+        "180",
+        "210"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "What is the main ingredient in guacamole?",
+      "options": [
+        "Cucumber",
+        "Avocado",
+        "Spinach",
+        "Lime"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "What is a young goat called?",
+      "options": [
+        "Calf",
+        "Foal",
+        "Cub",
+        "Kid"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "How many rings appear on the Olympic flag?",
+      "options": [
+        "Four",
+        "Five",
+        "Six",
+        "Seven"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Which board game features kings and queens?",
+      "options": [
+        "Chess",
+        "Checkers",
+        "Go",
+        "Backgammon"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

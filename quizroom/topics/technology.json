@@ -1,0 +1,105 @@
+{
+  "topic": "Technology",
+  "questions": [
+    {
+      "question": "What does CPU stand for?",
+      "options": [
+        "Computer Power Unit",
+        "Central Processing Unit",
+        "Core Program Utility",
+        "Central Pixel Unit"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Which company introduced the iPhone in 2007?",
+      "options": [
+        "Microsoft",
+        "Sony",
+        "Apple",
+        "Samsung"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "What does PDF stand for?",
+      "options": [
+        "Portable Document Format",
+        "Public Data File",
+        "Pixel Design Format",
+        "Printed Document Folder"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Who invented the World Wide Web?",
+      "options": [
+        "Alan Turing",
+        "Tim Berners-Lee",
+        "Grace Hopper",
+        "Ada Lovelace"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Which two digits are used in binary?",
+      "options": [
+        "1 and 2",
+        "0 and 2",
+        "0 and 1",
+        "2 and 3"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Which language primarily styles web pages?",
+      "options": [
+        "HTML",
+        "SQL",
+        "CSS",
+        "Python"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "What does GPS stand for?",
+      "options": [
+        "General Position Service",
+        "Global Positioning System",
+        "Graphic Processing Standard",
+        "Global Phone Signal"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Which device directs network traffic between networks?",
+      "options": [
+        "Monitor",
+        "Router",
+        "Keyboard",
+        "Printer"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Which technology is commonly used to pair wireless earbuds to phones?",
+      "options": [
+        "Ethernet",
+        "HDMI",
+        "Bluetooth",
+        "VGA"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Which unit represents eight bits?",
+      "options": [
+        "Byte",
+        "Hertz",
+        "Pixel",
+        "Watt"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

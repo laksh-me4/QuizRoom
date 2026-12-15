@@ -1,0 +1,105 @@
+{
+  "topic": "Sports",
+  "questions": [
+    {
+      "question": "How many players does a soccer team start with on the field?",
+      "options": [
+        "Nine",
+        "Ten",
+        "Eleven",
+        "Twelve"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Which sport is played at Wimbledon?",
+      "options": [
+        "Golf",
+        "Tennis",
+        "Cricket",
+        "Rugby"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "In which sport would you score a slam dunk?",
+      "options": [
+        "Volleyball",
+        "Basketball",
+        "Baseball",
+        "Handball"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "How many points is a touchdown worth in American football?",
+      "options": [
+        "Three",
+        "Five",
+        "Six",
+        "Seven"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "What piece of equipment is hit in badminton?",
+      "options": [
+        "Puck",
+        "Shuttlecock",
+        "Disc",
+        "Baton"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "How long is a marathon, to the nearest kilometer?",
+      "options": [
+        "21 km",
+        "32 km",
+        "42 km",
+        "50 km"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "In which sport are the terms birdie and eagle used?",
+      "options": [
+        "Tennis",
+        "Cycling",
+        "Golf",
+        "Swimming"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "How many bases are there on a standard baseball diamond, including home plate?",
+      "options": [
+        "Three",
+        "Four",
+        "Five",
+        "Six"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Which stroke is named for an insect?",
+      "options": [
+        "Backstroke",
+        "Breaststroke",
+        "Freestyle",
+        "Butterfly"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Which sport features a scrum?",
+      "options": [
+        "Rugby",
+        "Basketball",
+        "Hockey",
+        "Baseball"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "topic": "Movies & TV",
+  "questions": [
+    {
+      "question": "What type of animal is Nemo in Finding Nemo?",
+      "options": [
+        "Blue tang",
+        "Clownfish",
+        "Seahorse",
+        "Goldfish"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "What is the name of the cowboy in Toy Story?",
+      "options": [
+        "Buzz",
+        "Rex",
+        "Woody",
+        "Andy"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Which film features the song Let It Go?",
+      "options": [
+        "Frozen",
+        "Moana",
+        "Tangled",
+        "Encanto"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "What is the name of the coffee shop in Friends?",
+      "options": [
+        "Central Perk",
+        "Monk’s Café",
+        "Luke’s Diner",
+        "The Peach Pit"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Which film franchise features the character Darth Vader?",
+      "options": [
+        "Star Trek",
+        "Star Wars",
+        "The Matrix",
+        "Avatar"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "In which film does Dorothy visit the Land of Oz?",
+      "options": [
+        "Mary Poppins",
+        "The Wizard of Oz",
+        "Peter Pan",
+        "Fantasia"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "What kind of animal is Shrek’s companion Donkey?",
+      "options": [
+        "Horse",
+        "Mule",
+        "Goat",
+        "Donkey"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Who directed Jurassic Park (1993)?",
+      "options": [
+        "George Lucas",
+        "James Cameron",
+        "Steven Spielberg",
+        "Tim Burton"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "What is the name of the city in the TV series The Simpsons?",
+      "options": [
+        "Springfield",
+        "Shelbyville",
+        "Quahog",
+        "South Park"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Which film follows a rat named Remy who wants to cook?",
+      "options": [
+        "Up",
+        "Cars",
+        "Ratatouille",
+        "WALL-E"
+      ],
+      "correctIndex": 2
+    }
+  ]
+}

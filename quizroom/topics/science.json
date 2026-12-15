@@ -1,0 +1,105 @@
+{
+  "topic": "Science",
+  "questions": [
+    {
+      "question": "What is the chemical symbol for gold?",
+      "options": [
+        "Ag",
+        "Au",
+        "Gd",
+        "Go"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Which planet has the shortest year?",
+      "options": [
+        "Venus",
+        "Mars",
+        "Mercury",
+        "Earth"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "What gas do plants absorb for photosynthesis?",
+      "options": [
+        "Oxygen",
+        "Helium",
+        "Nitrogen",
+        "Carbon dioxide"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "What is the largest organ in the human body?",
+      "options": [
+        "Heart",
+        "Skin",
+        "Liver",
+        "Lungs"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Which force keeps planets in orbit around the Sun?",
+      "options": [
+        "Gravity",
+        "Friction",
+        "Magnetism",
+        "Buoyancy"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "How many legs does a spider have?",
+      "options": [
+        "Six",
+        "Eight",
+        "Ten",
+        "Twelve"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "What part of an atom has a negative charge?",
+      "options": [
+        "Proton",
+        "Neutron",
+        "Electron",
+        "Nucleus"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "What is the freezing point of pure water at standard pressure?",
+      "options": [
+        "0°C",
+        "10°C",
+        "32°C",
+        "100°C"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Which organ pumps blood around the body?",
+      "options": [
+        "Brain",
+        "Heart",
+        "Kidney",
+        "Stomach"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Which planet is known as the Red Planet?",
+      "options": [
+        "Jupiter",
+        "Saturn",
+        "Mars",
+        "Venus"
+      ],
+      "correctIndex": 2
+    }
+  ]
+}

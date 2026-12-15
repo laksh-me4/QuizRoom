@@ -1,0 +1,105 @@
+{
+  "topic": "Geography",
+  "questions": [
+    {
+      "question": "What is the capital of Canada?",
+      "options": [
+        "Toronto",
+        "Vancouver",
+        "Ottawa",
+        "Montreal"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Which continent contains the Sahara?",
+      "options": [
+        "Asia",
+        "Africa",
+        "Europe",
+        "Australia"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Which country is Lisbon the capital of?",
+      "options": [
+        "Portugal",
+        "Spain",
+        "Italy",
+        "Greece"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "What is the highest mountain above sea level?",
+      "options": [
+        "K2",
+        "Mount Everest",
+        "Kilimanjaro",
+        "Denali"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Which river flows through Paris?",
+      "options": [
+        "Thames",
+        "Danube",
+        "Rhine",
+        "Seine"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "question": "Which country includes the city of Kyoto?",
+      "options": [
+        "Japan",
+        "China",
+        "South Korea",
+        "Thailand"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "question": "Where is the Great Barrier Reef?",
+      "options": [
+        "Brazil",
+        "Australia",
+        "South Africa",
+        "Mexico"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "question": "Which country shares the Iberian Peninsula with Portugal and contains Madrid?",
+      "options": [
+        "France",
+        "Italy",
+        "Spain",
+        "Germany"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Which ocean lies between Africa and Australia?",
+      "options": [
+        "Atlantic",
+        "Arctic",
+        "Indian",
+        "Pacific"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "question": "Which country has Wellington as its capital?",
+      "options": [
+        "New Zealand",
+        "Australia",
+        "Ireland",
+        "Canada"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}
